@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="Aisyah" tvg-name="Aisyah" tvg-logo="https://cdn.leakgallery.com/content5/bluewieruka/72ba6ebf093de49f7eba_lgw_580px.webp", Aisyah
+https://m-cdn.video/hls/wy97wz908d2/master.m3u8
+
 #EXTINF:-1 group-title="Bluewiruka" tvg-name="Bluewiruka" tvg-logo="https://cdn.leakgallery.com/content5/bluewieruka/72ba6ebf093de49f7eba_lgw_580px.webp", Bluewiruka
 https://cdn.leakgallery.com/content5/bluewieruka/compressed_watermark_1335_bluewieruka_7064207723.mp4
 https://cdn.leakgallery.com/content5/bluewieruka/compressed_watermark_98005_bluewieruka_39659295374.mp4
